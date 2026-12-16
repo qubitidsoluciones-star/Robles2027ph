@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Altos del Roble P.H. · Portal del conjunto</title>
+<meta name="claude:search" content="Portal web de un conjunto residencial ficticio (Altos del Roble P.H., Bogotá). Permite consultar novedades, reglamento, resumen de la Ley 675 de 2001, proyectos, transparencia, preguntas frecuentes y directorio. Incluye un asistente de IA simulado y un panel de administración de demostración para publicar cambios con historial. Diseño premium en verde, marfil y dorado.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;700&display=swap">
+<style>
+:root{--goldt:#7a5c20;--bg:#f6f1e7;--surf:#fffdf8;--ink:#14201a;--mut:#5d6b62;--g1:#0f2b21;--g2:#1c4a38;--gold:#b8924a;--gold2:#e6c987;--line:#e3dac6;--sh:0 14px 40px -18px rgba(15,43,33,.35);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--goldt:#e6c987;--bg:#0b1510;--surf:#122019;--ink:#efe8d8;--mut:#9fb0a5;--line:#243a2f;--sh:0 14px 40px -18px #000}}
+:root[data-theme="dark"]{--goldt:#e6c987;--bg:#0b1510;--surf:#122019;--ink:#efe8d8;--mut:#9fb0a5;--line:#243a2f;--sh:0 14px 40px -18px #000}
+html{scroll-behavior:smooth;scroll-padding-top:calc(80px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 Manrope,system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0}
+a{color:inherit}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;padding:calc(12px + env(safe-area-inset-top,0px)) 5vw 12px;display:flex;align-items:center;gap:20px;background:rgba(15,43,33,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:#f3ecdc;border-bottom:1px solid rgba(230,201,135,.25)}
+nav b{font-family:Fraunces,serif;font-size:1.1rem;letter-spacing:.02em;margin-right:auto}
+nav a{text-decoration:none;font-size:.88rem;opacity:.85;position:relative;white-space:nowrap}
+nav a::after{content:"";position:absolute;left:0;bottom:-4px;height:1px;width:0;background:var(--gold2);transition:width .35s}
+nav a:hover::after{width:100%}
+.links{display:flex;gap:20px;overflow-x:auto;max-width:62vw;scrollbar-width:none}
+.btn{border:1px solid var(--gold);background:transparent;color:inherit;border-radius:99px;padding:8px 18px;font:inherit;font-size:.85rem;cursor:pointer;transition:.3s}
+.btn:hover,.btn.on{background:var(--gold);color:#14201a;transform:translateY(-2px)}
+.hero{min-height:100vh;min-height:100svh;display:grid;place-items:center;text-align:center;color:#f3ecdc;padding:120px 6vw 80px;background:radial-gradient(900px 500px at 75% 10%,rgba(184,146,74,.28),transparent 60%),radial-gradient(700px 500px at 10% 90%,rgba(46,120,88,.4),transparent 60%),linear-gradient(160deg,#0a1f17,#123a2b 60%,#0f2b21);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-50%;background:conic-gradient(from 0deg,transparent,rgba(230,201,135,.08),transparent 30%);animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero>div{position:relative;max-width:860px}
+.eyebrow{letter-spacing:.3em;text-transform:uppercase;font-size:.75rem;color:var(--gold2)}
+.hero h1{font-size:clamp(2.4rem,7vw,5rem);margin:18px 0}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--gold2),var(--gold),var(--gold2));background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite}
+@keyframes sh{to{background-position:200%}}
+.hero p{opacity:.85;max-width:620px;margin:0 auto 30px}
+.stats{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:44px}
+.stat{padding:18px 26px;border:1px solid rgba(230,201,135,.3);border-radius:18px;background:rgba(255,255,255,.05);min-width:130px}
+.stat b{display:block;font:700 2rem Fraunces,serif;color:var(--gold2)}
+.stat span{font-size:.78rem;opacity:.8}
+section{padding:90px 6vw;max-width:1180px;margin:auto}
+.tag{color:var(--goldt);letter-spacing:.25em;text-transform:uppercase;font-size:.72rem;font-weight:700}
+h2{font-size:clamp(1.8rem,4vw,2.8rem);margin:8px 0 12px}
+.lead{color:var(--mut);max-width:640px;margin:0 0 32px}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.tools input,.f input,.f select,.f textarea{flex:1;min-width:200px;padding:12px 16px;border-radius:12px;border:1px solid var(--line);background:var(--surf);color:var(--ink);font:inherit}
+.chip{padding:8px 16px;border-radius:99px;border:1px solid var(--line);background:var(--surf);color:var(--ink);cursor:pointer;font:inherit;font-size:.82rem;transition:.25s}
+.chip.on,.chip:hover{background:var(--g2);color:#fff;border-color:var(--g2)}
+.tl{border-left:2px solid var(--line);margin-left:8px}
+.it{position:relative;padding:0 0 26px 30px}
+.it::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px var(--bg),0 0 0 6px var(--gold2)}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:20px;padding:22px 24px;box-shadow:var(--sh);transition:transform .35s,box-shadow .35s}
+.card:hover{transform:translateY(-5px)}
+.meta{display:flex;gap:10px;flex-wrap:wrap;font-size:.76rem;color:var(--mut);margin-bottom:8px;align-items:center}
+.pill{background:linear-gradient(90deg,var(--gold),var(--gold2));color:#14201a;border-radius:99px;padding:2px 10px;font-weight:700}
+.pill.n{background:var(--g2);color:#fff}
+details summary{cursor:pointer;color:var(--goldt);font-size:.82rem;margin-top:8px}
+.acc details{background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin-bottom:10px;transition:.3s}
+.acc details[open]{box-shadow:var(--sh);border-color:var(--gold)}
+.acc summary{font:600 1.02rem Fraunces,serif;color:var(--ink);margin:0}
+.acc p{color:var(--mut);margin:10px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden;margin-top:12px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--g2),var(--gold));border-radius:9px;transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
+.note{font-size:.8rem;color:var(--mut);border-left:3px solid var(--gold);padding-left:12px;margin-top:20px}
+footer{background:var(--g1);color:#cdd8cf;text-align:center;padding:40px 6vw;font-size:.85rem}
+.modal{position:fixed;inset:0;z-index:50;background:rgba(5,15,10,.7);backdrop-filter:blur(6px);display:none;place-items:center;padding:20px}
+.modal.open{display:grid;animation:fd .3s}
+@keyframes fd{from{opacity:0}}
+.box{background:var(--surf);border-radius:24px;padding:28px;max-width:560px;width:100%;max-height:88vh;overflow:auto;border:1px solid var(--gold);animation:up .45s cubic-bezier(.2,.7,.2,1)}
+@keyframes up{from{transform:translateY(30px);opacity:0}}
+.f{display:grid;gap:10px;margin-top:14px}
+.f .btn{background:var(--g2);color:#fff;border-color:var(--g2)}
+html{font-size:var(--fs,16px)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+mark{background:var(--gold2);color:#14201a;border-radius:4px;padding:0 2px}
+.acc .chip{margin-top:12px}a.chip{text-decoration:none;display:inline-block}#ex{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.bb{display:none}
+.chat{background:var(--surf);border:1px solid var(--line);border-radius:24px;box-shadow:var(--sh);overflow:hidden;max-width:760px}
+.msgs{height:340px;overflow:auto;padding:18px;display:flex;flex-direction:column;gap:12px}
+.m{max-width:88%;padding:12px 16px;border-radius:18px;animation:up .4s}
+.m.u{align-self:flex-end;background:var(--g2);color:#fff;border-bottom-right-radius:4px}
+.m.a{background:var(--bg);border:1px solid var(--line);border-bottom-left-radius:4px}
+.cite{display:block;margin-top:8px;font-size:.78rem;color:var(--goldt)}
+.dots i{font-style:normal;color:var(--gold);animation:bl 1s infinite}.dots i:nth-child(2){animation-delay:.2s}.dots i:nth-child(3){animation-delay:.4s}
+@keyframes bl{50%{opacity:.2}}
+.cin{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}.cin input{flex:1;min-width:0;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
+.sg{display:flex;gap:8px;flex-wrap:wrap;padding:0 14px 12px}
+.toast{position:fixed;left:50%;bottom:calc(90px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--g1);color:#fff;padding:10px 18px;border-radius:99px;z-index:60;font-size:.85rem;animation:up .3s}
+.mlinks{display:grid;gap:8px;margin-bottom:14px}.mlinks a{padding:14px;border:1px solid var(--line);border-radius:14px;text-decoration:none}
+@media(max-width:720px){
+.links{display:none}
+nav{padding-left:4vw;padding-right:4vw;gap:8px}nav b{font-size:.95rem}#adm{font-size:.75rem;padding:8px 12px}
+section{padding:56px 5vw}.hero{padding:100px 5vw 70px}
+.stat{min-width:calc(50% - 8px);padding:12px}
+.btn,.chip{min-height:44px}.tools input{min-width:0;width:100%}
+.card{padding:18px}.it{padding-left:22px}
+.modal{place-items:end center;padding:0}.box{border-radius:24px 24px 0 0;padding-bottom:calc(28px + env(safe-area-inset-bottom,0px))}
+body{padding-bottom:78px}
+.bb{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(15,43,33,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid rgba(230,201,135,.3);padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px))}
+.bb a,.bb button{display:flex;flex-direction:column;align-items:center;gap:2px;font:inherit;font-size:.68rem;color:#e9e2d0;background:none;border:0;text-decoration:none;padding:6px 0;min-height:48px;cursor:pointer}
+.bb span{font-size:1.2rem}.msgs{height:300px}
+}
+@media print{nav,.bb,.hero,.tools,#asistente,.modal,footer,.chip{display:none!important}section{padding:16px 0}.rv{opacity:1!important;transform:none!important}body{background:#fff;color:#000}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Principal"><b><svg width="26" height="26" viewBox="0 0 32 32" fill="none" stroke="#e6c987" stroke-width="1.6" aria-hidden="true" style="vertical-align:-6px"><path d="M16 29V14M16 14c-6 0-9-4-9-9 6 0 9 3 9 9zm0 4c5 0 8-3 8-8-5 0-8 3-8 8z"/></svg> Altos del Roble</b>
+<div class="links"><a href="#novedades">Novedades</a><a href="#reglamento">Reglamento</a><a href="#ley">Ley 675</a><a href="#proyectos">Proyectos</a><a href="#transparencia">Transparencia</a><a href="#faq">FAQ</a></div>
+<button class="btn" id="fs" aria-label="Cambiar tamaño de letra">Aa</button><button class="btn" id="th" aria-label="Cambiar tema">◐</button>
+<button class="btn" id="adm">Administración</button></nav>
+
+<header class="hero" id="top"><div>
+<div class="eyebrow">Conjunto residencial P.H. · Bogotá</div>
+<h1>Vivir bien se <em>acuerda</em> entre todos</h1>
+<p>Un solo lugar, siempre actualizado, con las normas, decisiones y proyectos que cuidan nuestra comunidad.</p>
+<a href="#novedades"><button class="btn on">Ver novedades</button></a>
+<div class="stats">
+<div class="stat"><b data-n="240">0</b><span>Unidades privadas</span></div>
+<div class="stat"><b data-n="12">0</b><span>Proyectos entregados</span></div>
+<div class="stat"><b data-n="96">0</b><span>% recaudo cuotas</span></div>
+</div></div></header>
+
+<section id="novedades" class="rv">
+<div class="tag">Al día</div><h2>Novedades y cambios normativos</h2>
+<p class="lead">Cada publicación conserva su historial de versiones: se ve qué cambió y cuándo.</p>
+<div class="tools"><input id="q" placeholder="Buscar normas, decretos, avisos…" aria-label="Buscar">
+<span id="chips"></span></div>
+<div id="ex"></div><div class="tl" id="tl"></div>
+</section>
+
+<section id="reglamento" class="rv">
+<div class="tag">Convivencia</div><h2>Reglamento y manual de convivencia</h2>
+<p class="lead">Contenido de ejemplo para el conjunto ficticio. Cada administración carga aquí su reglamento oficial.</p>
+<div class="acc" id="reg"></div>
+</section>
+
+<section id="ley" class="rv">
+<div class="tag">Marco legal</div><h2>Ley 675 de 2001 en lenguaje simple</h2>
+<p class="lead">Resumen informativo del régimen de propiedad horizontal vigente en Colombia.</p>
+<div class="grid" id="ley-g"></div>
+<p class="note">Resumen informativo: no reemplaza el texto oficial ni asesoría jurídica. Verificado por última vez: 16 de diciembre de 2026. Existen proyectos de reforma en el Congreso; esta sección se actualizará si alguno se aprueba.</p>
+</section>
+
+<section id="proyectos" class="rv">
+<div class="tag">Gestión</div><h2>Proyectos realizados y en curso</h2>
+<p class="lead">Inversión, estado y avance de cada obra o mejora.</p>
+<div class="grid" id="pr"></div>
+</section>
+
+<section id="transparencia" class="rv">
+<div class="tag">Transparencia</div><h2>Informes y finanzas</h2>
+<p class="lead">Documentos de ejemplo; en producción enlazan a PDFs reales.</p>
+<div class="grid" id="tr"></div>
+</section>
+
+<section id="faq" class="rv">
+<div class="tag">Ayuda</div><h2>Preguntas frecuentes y directorio</h2>
+<div class="acc" id="fq"></div>
+<div class="grid" id="dir" style="margin-top:28px"></div>
+</section>
+
+<section id="asistente" class="rv"><div class="tag">Asistente virtual</div><h2>Pregunta por las normas</h2><p class="lead">Demostración: respuestas simuladas con base en el contenido de este portal, siempre con la referencia de dónde salen.</p>
+<div class="chat"><div class="msgs" id="msgs" aria-live="polite"></div><div class="sg" id="sg"><button class="chip" data-s="¿Puedo tener mascota?">¿Puedo tener mascota?</button><button class="chip" data-s="¿Horario de mudanzas?">¿Horario de mudanzas?</button><button class="chip" data-s="¿Qué pasa si me atraso en la cuota?">¿Y si me atraso en la cuota?</button><button class="chip" data-s="¿Cómo reservo el salón social?">¿Cómo reservo el salón?</button></div><div class="cin"><input id="qi" placeholder="Escribe tu pregunta…" aria-label="Pregunta"><button class="btn on" id="ask">Enviar</button></div></div>
+<p class="note">Asistente de demostración: no consulta una IA real ni reemplaza la asesoría jurídica ni el reglamento oficial.</p></section>
+<div class="bb" role="navigation" aria-label="Acceso rápido"><a href="#novedades"><span>📰</span>Novedades</a><a href="#reglamento"><span>📖</span>Reglamento</a><a href="#proyectos"><span>🏗️</span>Proyectos</a><a href="#asistente"><span>✨</span>Asistente</a><button id="mo"><span>☰</span>Más</button></div>
+<div class="modal" id="mm"><div class="box" role="dialog" aria-modal="true" aria-label="Menú"><div class="mlinks"><a href="#top">Inicio</a><a href="#ley">Ley 675</a><a href="#transparencia">Transparencia</a><a href="#faq">Preguntas y directorio</a></div><button class="chip" id="mc">Cerrar</button></div></div>
+<footer>Altos del Roble P.H. · Conjunto ficticio de demostración · Portal MVP por HabitatTech</footer>
+
+<div class="modal" id="m"><div class="box" role="dialog" aria-modal="true" aria-label="Panel de administración">
+<div id="login"><h3>Panel de administración</h3>
+<p style="color:var(--mut)">Demostración: use el PIN <b>1234</b>. En producción esto se conecta a Google Sheets con roles reales.</p>
+<div class="f"><input id="pin" type="password" placeholder="PIN"><button class="btn" id="go">Ingresar</button></div></div>
+<div id="panel" hidden><h3>Publicar o editar novedad</h3>
+<div class="f">
+<select id="sel"><option value="">➕ Nueva publicación</option></select>
+<select id="tp"><option>Norma</option><option>Decreto</option><option>Aviso</option><option>Asamblea</option></select>
+<input id="tt" placeholder="Título">
+<textarea id="tx" rows="4" placeholder="Resumen del cambio"></textarea>
+<button class="btn" id="pub">Publicar</button></div></div>
+<button class="chip" style="margin-top:16px" id="cl">Cerrar</button>
+</div></div>
+
+<script>
+const $=s=>document.querySelector(s);
+const fmt=d=>new Date(d+"T12:00:00").toLocaleDateString("es-CO",{day:"numeric",month:"long",year:"numeric"});
+let news=[
+{id:1,c:1,t:"Decreto",ti:"Nuevo horario de mudanzas y trasteos",d:"2026-12-10",tx:"Las mudanzas se realizan de lunes a sábado entre 8:00 a. m. y 5:00 p. m., con reserva previa de 48 horas.",h:[{d:"2026-11-02",tx:"Mudanzas de lunes a viernes, 8:00 a. m. a 4:00 p. m."}]},
+{id:2,t:"Asamblea",ti:"Convocatoria a asamblea ordinaria 2027",d:"2026-12-05",tx:"La asamblea ordinaria se realizará dentro de los tres primeros meses del año. La fecha y el orden del día se publicarán con la antelación que exige el reglamento.",h:[]},
+{id:3,c:1,t:"Norma",ti:"Actualización de normas sobre mascotas",d:"2026-11-20",tx:"Las mascotas deben transitar con correa en zonas comunes y sus tenedores recoger los residuos de inmediato.",h:[]},
+{id:4,t:"Aviso",ti:"Mantenimiento de ascensores torre 2",d:"2026-11-14",tx:"El mantenimiento preventivo se hará el sábado entre 9:00 a. m. y 1:00 p. m. Se habilitarán escaleras de servicio.",h:[]}];
+const reg=[["Convivencia y ruido","Se debe respetar el descanso de los vecinos. El volumen elevado de música o reuniones debe evitarse en horas nocturnas, según los horarios que fije el reglamento del conjunto."],["Zonas comunes y reservas","El salón social, BBQ y gimnasio se reservan con la administración. El solicitante responde por el estado en que se entrega el espacio."],["Parqueaderos","Cada unidad usa solo su cupo asignado. Los visitantes parquean en las celdas autorizadas y con registro en portería."],["Mascotas","Se permiten mascotas con vacunas al día, correa en zonas comunes y recolección de residuos."],["Obras y reformas","Toda obra en unidades privadas requiere aviso escrito a la administración y respeto de fachada y estructura."],["Residuos y reciclaje","Separar en la fuente y usar los horarios y puntos de recolección definidos."]];
+const ley=[["Dos tipos de propiedad","Cada propietario tiene bienes privados y comparte bienes comunes con los demás copropietarios, según su coeficiente."],["Cuotas de administración","Los propietarios pagan cuotas ordinarias y, cuando la asamblea lo aprueba, extraordinarias. La mora genera intereses, con tope en una y media veces el interés bancario corriente."],["Asamblea general","Es el máximo órgano. La reunión ordinaria se hace dentro de los tres primeros meses del año y sus decisiones obligan a todos."],["Administrador y consejo","El administrador representa legalmente al conjunto. El consejo apoya y vigila su gestión cuando aplica por tamaño."],["Sanciones","Incumplir el reglamento puede generar sanciones graduales previstas en la ley y el reglamento, con respeto al debido proceso."],["Convivencia","Existen comités y mecanismos de conciliación para resolver conflictos entre vecinos antes de acudir a instancias judiciales."]];
+const pr=[["Renovación de fachadas","Entregado",100,"$ 480 M"],["Cambio de luminarias LED","Entregado",100,"$ 96 M"],["Cubierta del salón social","En ejecución",68,"$ 210 M"],["Cámaras y control de acceso","En ejecución",35,"$ 150 M"],["Zona de juegos infantil","Planeado",10,"$ 120 M"]];
+const tr=[["Informe de gestión 2025","Resumen anual de la administración"],["Estados financieros","Balance y estado de resultados"],["Presupuesto 2027","Proyección de ingresos y gastos"],["Actas de asamblea","Histórico de decisiones"]];
+const fq=[["¿Cómo reservo el salón social?","Solicite la reserva por el formulario de la administración con mínimo 5 días de antelación."],["¿Cómo obtengo un paz y salvo?","Se emite cuando la unidad está al día en cuotas. Pídalo a la administración."],["¿Cómo radico una queja o sugerencia?","Escriba a la administración; recibirá respuesta dentro de los plazos del reglamento."]];
+const dir=[["Administración","Lun–Vie · 8:00–5:00","admin@altosdelroble.example"],["Portería","24 horas","Ext. 100"],["Emergencias","Línea nacional","123"]];
+const nz=s=>s.toLowerCase().normalize("NFD").replace(/[^a-z0-9 ]/g,"");
+const hl=(s,q)=>{if(!q)return s;const i=s.toLowerCase().indexOf(q);return i<0?s:s.slice(0,i)+"<mark>"+s.slice(i,i+q.length)+"</mark>"+hl(s.slice(i+q.length),q)};
+let rd=[];try{rd=JSON.parse(localStorage.getItem("rd")||"[]")}catch(e){}
+const url=id=>location.href.split("#")[0]+"#"+id;
+const act=n=>`<div class="meta" style="margin:14px 0 0"><a class="chip" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(n.ti+" — "+url("n-"+n.id))}">Compartir</a><button class="chip" data-cp="n-${n.id}">Copiar enlace</button>${n.c?`<button class="chip" data-rd="${n.id}">${rd.includes(n.id)?"✓ Leído":"Confirmar lectura"}</button>`:""}</div>`;
+function extra(q){const e=$("#ex");if(!q){e.innerHTML="";return}const n=nz(q);const L=[...reg.map((x,i)=>["art-"+(i+1),x,"Art. "+(i+1)]),...fq.map((x,i)=>["faq-"+(i+1),x,"FAQ"])].filter(l=>nz(l[1][0]+" "+l[1][1]).includes(n));e.innerHTML=L.map(l=>`<a class="chip" href="#${l[0]}">${l[2]} · ${l[1][0]}</a>`).join("")}
+let tipo="Todos";
+function renderNews(){const q=$("#q").value.toLowerCase();
+$("#tl").innerHTML=news.filter(n=>(tipo=="Todos"||n.t==tipo)&&(n.ti+n.tx).toLowerCase().includes(q)).sort((a,b)=>b.d.localeCompare(a.d)).map(n=>{const recent=(Date.now()-new Date(n.d))/864e5<14;return `<div class="it" id="n-${n.id}"><div class="card"><div class="meta"><span class="pill n">${n.t}</span><span>${fmt(n.d)}</span>${n.h.length?`<span class="pill">v${n.h.length+1} · actualizado</span>`:recent?`<span class="pill">Nuevo</span>`:""}</div><h3>${hl(n.ti,q)}</h3><p style="margin:8px 0 0;color:var(--mut)">${hl(n.tx,q)}</p>${n.h.length?`<details><summary>Ver historial de versiones</summary>${n.h.slice().reverse().map(h=>`<p style="font-size:.85rem;color:var(--mut)"><b>${fmt(h.d)}:</b> ${h.tx}</p>`).join("")}</details>`:""}${act(n)}</div></div>`}).join("")||`<div class="card" style="text-align:center">Sin resultados. Prueba con otra palabra o revisa los accesos de arriba.</div>`;
+extra(q);const s=$("#sel");s.innerHTML='<option value="">➕ Nueva publicación</option>'+news.map(n=>`<option value="${n.id}">${n.ti}</option>`).join("")}
+$("#chips").innerHTML=["Todos","Norma","Decreto","Aviso","Asamblea"].map(t=>`<button class="chip ${t=="Todos"?"on":""}">${t}</button>`).join(" ");
+$("#chips").onclick=e=>{if(e.target.className.includes("chip")){tipo=e.target.textContent;document.querySelectorAll("#chips .chip").forEach(c=>c.classList.toggle("on",c==e.target));renderNews()}};
+$("#q").oninput=renderNews;
+const acc=(el,a)=>$(el).innerHTML=a.map(r=>`<details><summary>${r[0]}</summary><p>${r[1]}</p></details>`).join("");
+const accn=(el,a,p,l)=>$(el).innerHTML=a.map((r,i)=>`<details id="${p}-${i+1}"><summary>${l?l+" "+(i+1)+" · ":""}${r[0]}</summary><p>${r[1]}</p><button class="chip" data-cp="${p}-${i+1}">Copiar enlace</button></details>`).join("");accn("#reg",reg,"art","Art.");accn("#fq",fq,"faq");
+$("#ley-g").innerHTML=ley.map(r=>`<div class="card"><h3 style="font-size:1.1rem">${r[0]}</h3><p style="color:var(--mut);margin:8px 0 0">${r[1]}</p></div>`).join("");
+$("#pr").innerHTML=pr.map(p=>`<div class="card"><div class="meta"><span class="pill ${p[1]=="Entregado"?"n":""}">${p[1]}</span><span>${p[3]}</span></div><h3 style="font-size:1.1rem">${p[0]}</h3><div class="bar"><i data-w="${p[2]}"></i></div><small style="color:var(--mut)">${p[2]}% de avance</small></div>`).join("");
+$("#tr").innerHTML=tr.map(r=>`<div class="card"><h3 style="font-size:1.05rem">${r[0]}</h3><p style="color:var(--mut);margin:6px 0 0">${r[1]}</p><small style="color:var(--goldt)">Descargar PDF →</small></div>`).join("");
+$("#dir").innerHTML=dir.map(r=>`<div class="card"><h3 style="font-size:1.05rem">${r[0]}</h3><p style="color:var(--mut);margin:6px 0 0">${r[1]}<br>${r[2]}</p></div>`).join("");
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");e.target.querySelectorAll(".bar i").forEach(b=>b.style.width=b.dataset.w+"%");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".rv").forEach(s=>io.observe(s));
+document.querySelectorAll("[data-n]").forEach(el=>{const t=+el.dataset.n;let i=0;const k=setInterval(()=>{i+=Math.ceil(t/50);if(i>=t){i=t;clearInterval(k)}el.textContent=i},30)});
+$("#th").onclick=()=>{const r=document.documentElement,d=r.dataset.theme?r.dataset.theme=="dark":matchMedia("(prefers-color-scheme:dark)").matches;r.dataset.theme=d?"light":"dark"};
+$("#adm").onclick=()=>$("#m").classList.add("open");
+$("#cl").onclick=()=>$("#m").classList.remove("open");
+$("#go").onclick=()=>{if($("#pin").value=="1234"){$("#login").hidden=true;$("#panel").hidden=false}else $("#pin").placeholder="PIN incorrecto";$("#pin").value=""};
+$("#sel").onchange=e=>{const n=news.find(x=>x.id==e.target.value);$("#tt").value=n?n.ti:"";$("#tx").value=n?n.tx:"";if(n)$("#tp").value=n.t};
+$("#pub").onclick=()=>{const ti=$("#tt").value.trim(),tx=$("#tx").value.trim();if(!ti||!tx)return;const today=new Date().toISOString().slice(0,10),n=news.find(x=>x.id==$("#sel").value);
+if(n){n.h.push({d:n.d,tx:n.tx});n.ti=ti;n.tx=tx;n.t=$("#tp").value;n.d=today}else news.push({id:Date.now(),t:$("#tp").value,ti,d:today,tx,h:[]});
+$("#tt").value=$("#tx").value="";renderNews();$("#m").classList.remove("open");location.hash="#novedades"};
+renderNews();
+const toast=t=>{const d=document.createElement("div");d.className="toast";d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.remove(),2200)};
+document.addEventListener("click",e=>{const c=e.target.closest("[data-cp]");if(c){const u=url(c.dataset.cp);(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>toast("Enlace copiado")).catch(()=>{location.hash=c.dataset.cp;toast("Copia el enlace desde la barra de direcciones")})}const r=e.target.closest("[data-rd]");if(r){const id=+r.dataset.rd;if(!rd.includes(id))rd.push(id);try{localStorage.setItem("rd",JSON.stringify(rd))}catch(x){}r.textContent="✓ Leído"}});
+function go(){const h=location.hash.slice(1),el=h&&document.getElementById(h);if(el){if(el.tagName=="DETAILS")el.open=true;el.scrollIntoView({behavior:"smooth",block:"center"})}}
+addEventListener("hashchange",go);go();
+addEventListener("keydown",e=>{if(e.key=="Escape")document.querySelectorAll(".modal.open").forEach(m=>m.classList.remove("open"))});
+addEventListener("beforeprint",()=>document.querySelectorAll("details").forEach(d=>d.open=true));
+let fs=16;$("#fs").onclick=()=>{fs=fs>=20?16:fs+2;document.documentElement.style.setProperty("--fs",fs+"px")};
+$("#mo").onclick=()=>$("#mm").classList.add("open");
+$("#mm").onclick=e=>{if(e.target.closest("a")||e.target.id=="mm"||e.target.id=="mc")$("#mm").classList.remove("open")};
+const kb=[
+[["mascota","perro","gato","correa"],"Las mascotas deben ir con correa en zonas comunes, tener vacunas al día y sus tenedores recoger los residuos de inmediato.","Reglamento · Art. 4","art-4"],
+[["ruido","musica","fiesta","volumen","bulla"],"Se debe respetar el descanso de los vecinos y evitar el volumen elevado en horas nocturnas, según los horarios del reglamento.","Reglamento · Art. 1","art-1"],
+[["mudanza","trasteo"],"Las mudanzas se hacen de lunes a sábado, de 8:00 a. m. a 5:00 p. m., con reserva previa de 48 horas.","Novedad · Horario de mudanzas","n-1"],
+[["salon","reserv","bbq","gimnasio","social"],"El salón social, el BBQ y el gimnasio se reservan con la administración; quien reserva responde por el estado del espacio.","Reglamento · Art. 2","art-2"],
+[["parqueadero","visitante","carro","moto","cupo"],"Cada unidad usa solo su cupo asignado; los visitantes parquean en celdas autorizadas con registro en portería.","Reglamento · Art. 3","art-3"],
+[["obra","reforma","remodel","arreglo"],"Toda obra en una unidad privada requiere aviso escrito a la administración y respetar fachada y estructura.","Reglamento · Art. 5","art-5"],
+[["cuota","mora","interes","atras","pagar"],"Las cuotas ordinarias son obligatorias; la mora genera intereses con tope en una y media veces el interés bancario corriente.","Ley 675 · Cuotas","ley"],
+[["asamblea","reunion","convocatoria"],"La asamblea ordinaria se realiza dentro de los tres primeros meses del año; fecha y orden del día se publican con antelación.","Novedad · Asamblea 2027","n-2"],
+[["multa","sancion","castigo"],"Incumplir el reglamento puede generar sanciones graduales, respetando el debido proceso.","Ley 675 · Sanciones","ley"],
+[["paz y salvo","certificado"],"El paz y salvo se emite cuando la unidad está al día en cuotas; se pide a la administración.","Preguntas frecuentes","faq-2"]];
+const msgs=$("#msgs");
+const add=(c,h)=>{const d=document.createElement("div");d.className="m "+c;d.innerHTML=h;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;return d};
+function ask(t){t=t.trim();if(!t)return;add("u",t.replace(/</g,"&lt;"));const n=nz(t);let b=null,s=0;kb.forEach(k=>{const c=k[0].filter(w=>n.includes(w)).length;if(c>s){s=c;b=k}});const d=add("a",'<span class="dots"><i>●</i><i>●</i><i>●</i></span>');
+setTimeout(()=>{if(!b){d.textContent="No encontré eso en el contenido de este conjunto. Prueba con mascotas, mudanzas, cuotas, parqueaderos o reservas, o consulta a la administración.";return}const w=b[1].split(" ");d.textContent="";let i=0;const k=setInterval(()=>{d.textContent+=(i?" ":"")+w[i++];msgs.scrollTop=msgs.scrollHeight;if(i>=w.length){clearInterval(k);d.insertAdjacentHTML("beforeend",`<a class="cite" href="#${b[3]}">📎 ${b[2]}</a>`)}},45)},900)}
+$("#ask").onclick=()=>{ask($("#qi").value);$("#qi").value=""};$("#qi").onkeydown=e=>{if(e.key=="Enter")$("#ask").click()};
+$("#sg").onclick=e=>{if(e.target.dataset.s)ask(e.target.dataset.s)};
+add("a","Hola, soy el asistente virtual de Altos del Roble. Pregúntame por las normas del conjunto.");
+</script>
+</body>
+</html>
